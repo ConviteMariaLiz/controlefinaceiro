@@ -1,0 +1,11 @@
+services:
+  pega-oferta:
+    build: .
+    ports:
+      # So esta maquina acessa. Para publicar, use um proxy com HTTPS (Caddy/Nginx) na frente.
+      - "127.0.0.1:3000:3000"
+    volumes:
+      - ./dados:/app/dados
+    environment:
+      - NEXT_PUBLIC_APP_URL=http://localhost:3000
+    restart: unless-stopped

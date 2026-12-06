@@ -1,0 +1,43 @@
+{
+  "name": "pega-oferta",
+  "version": "1.4.0",
+  "private": true,
+  "description": "Motor open-source de grupos de ofertas para afiliados: garimpa, limpa, troca o link pela sua tag, barra repetidas e dispara no WhatsApp, Telegram e vitrine web.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1",
+    "tudo": "node scripts/tudo.mjs",
+    "producao": "next build && node scripts/tudo.mjs --producao",
+    "resetar-conta": "node --experimental-sqlite scripts/resetar-conta.mjs",
+    "typecheck": "tsc --noEmit",
+    "test": "node --experimental-strip-types --test \"tests/*.test.mjs\""
+  },
+  "dependencies": {
+    "@fontsource-variable/bricolage-grotesque": "^5.2.5",
+    "@fontsource-variable/instrument-sans": "^5.2.5",
+    "@fontsource/ibm-plex-mono": "^5.2.5",
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.3",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.8",
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "tailwindcss": "^4.1.8",
+    "typescript": "^5.8.3"
+  },
+  "overrides": {
+    "postcss": "^8.5.34"
+  }
+}
